@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Mix Bot | Bachelor's Thesis</title>
+    
+    <meta name="description" content="Official presentation of the bachelor's thesis dedicated to the development of the high-performance music Telegram bot The Mix Bot with a local caching function.">
+    <meta name="keywords" content="Telegram bot, Node.js, music bot, bachelor's thesis, The Mix Bot">
+    <meta name="author" content="System Developer">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:title" content="Bachelor's Thesis: The Mix Bot">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://liaamirt.github.io/the-mix-bot/en.html">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Thesis",
+      "name": "Development of the intelligent music Telegram bot 'The Mix Bot'",
+      "inSupportOf": "Obtaining a Bachelor's degree in Software Engineering",
+      "author": {
+        "@type": "Person",
+        "name": "Bachelor Student"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "National University"
+      },
+      "datePublished": "2026-05-15",
+      "abstract": "This bachelor's thesis develops a cross-platform music bot that uses local caching to overcome audio stream delays and integrates genre-oriented autoplay algorithms.",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "The Mix Bot",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Telegram, Discord",
+        "description": "Autonomous audio engine with dynamic embeds and Edge-ready preloading system.",
+        "url": "https://github.com/liaamirt/the-mix-bot.git"
+      }
+    }
+    </script>
+    <meta property="og:image" content="https://liaamirt.github.io/the-mix-bot/assets/img/og-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:description" content="Presentation of the diploma project on creating a high-performance music bot for Telegram with Autoplay functionality.">
+    <meta property="og:locale" content="en_US">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Bachelor's Thesis: The Mix Bot">
+    <meta name="twitter:description" content="Presentation of the diploma project on creating a high-performance music bot for Telegram with Autoplay functionality.">
+    <meta name="twitter:image" content="https://liaamirt.github.io/the-mix-bot/assets/img/og-preview.png">
+    
+    <link rel="stylesheet" href="./assets/css/reset.css">
+    <link rel="stylesheet" href="./assets/css/main.css">
+    
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicons/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicons/favicon-96x96.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicons/favicon-96x96.png">
+</head>
+<body>
+    <header role="banner" aria-label="Site header with logo and navigation">
+        <nav role="navigation" aria-label="Main site menu">
+            <div class="lang-switcher" aria-label="Site language switcher">
+                <a href="index.html">УКР</a>
+                <a href="en.html" class="active" aria-current="page">ENG</a>
+            </div>
+        </nav>
+    </header>
+
+    <main role="main" id="main-content">
+        
+        <section id="hero" class="hero-section" aria-labelledby="hero-title">
+            <div class="container">
+                <img src="./assets/img/uni-logo.png" alt="University Logo" class="hero-logo" width="150" height="150">
+                <h1 id="hero-title">Development of a high-performance music bot The Mix Bot with autoplay functionality</h1>
+                
+                <div class="thesis-meta">
+                    <p><strong>Keywords:</strong> Telegram API, Node.js, local caching, intelligent Autoplay, Edge-ready audio, ExGram.</p>
+                </div>
+                
+                <p class="hero-description">
+                    This bachelor's thesis presents the development of an innovative music bot that completely eliminates the problem of streaming audio buffering thanks to a local track caching system. The bot is equipped with a genre-oriented autoplay engine and supports 21 interface languages.
+                </p>
+            </div>
+        </section>
+
+        <section id="relevance" class="content-section" aria-labelledby="relevance-title">
+            <div class="container">
+                <h2 id="relevance-title">Relevance and Objective</h2>
+                <div class="card-grid">
+                    <div class="card">
+                        <h3>The Problem</h3>
+                        <p>Most existing solutions for media broadcasting in messengers work on the principle of direct streaming. With the slightest fluctuations in network bandwidth (ISP throttling), audio stuttering and connection drops occur.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Development Objective</h3>
+                        <p>To design and implement the "Edge-ready audio core" architecture, which will preload entire audio queues into the server's local storage, guaranteeing an uninterrupted user experience and resilience to packet loss.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="methodology" class="content-section" aria-labelledby="tasks-title">
+            <div class="container">
+                <h2 id="tasks-title">Main Tasks and Methodology</h2>
+                <ul class="tasks-list">
+                    <li><strong>Local Audio Cache Subsystem Development:</strong> Implementation of a mechanism for downloading media files to the server disk before initializing the voice stream.</li>
+                    <li><strong>Autoplay Engine Implementation:</strong> Creation of an algorithm that, after the queue finishes, automatically selects tracks from 20 available genres, filtering out educational videos and podcasts by analyzing duration and keywords in titles.</li>
+                    <li><strong>Dynamic Embeds Design:</strong> Creation of a two-row interactive control panel (Play, Pause, Skip, Loop) with automatic status updates in real-time.</li>
+                    <li><strong>Scaling (Sharding):</strong> Setting up sharding to support the bot's simultaneous operation on thousands of servers by distributing the load across different process instances.</li>
+                </ul>
+                
+                <figure class="user-functions-diagram">
+                    <picture>
+                        <source srcset="./assets/img/bot-functions.png" type="image/png">
+                        <img src="./assets/img/bot-functions.png" 
+                             alt="Functions available to the user in the telegram bot: Leave a review, book a table, our contacts" 
+                             loading="lazy" 
+                             width="1450" 
+                             height="150" 
+                             style="width: 100%; height: auto; border-radius: 8px;">
+                    </picture>
+                    <figcaption>Fig 1. Main user functions (Leave a review, Book a table, Our contacts)</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="results" class="content-section" aria-labelledby="results-title">
+            <div class="container">
+                <h2 id="results-title">Expected Results and Contacts</h2>
+                <div class="results-content">
+                    <p>As a result of the work, a resilient software product was created. The Mix Bot demonstrates zero buffering during peak loads on Discord/Telegram servers, correctly handles connection loss (voice connection watchdog), and implements a graceful SIGINT shutdown.</p>
+                </div>
+                
+                <address class="contact-card">
+                    <h3>Contact Information</h3>
+                    <p><strong>Researcher:</strong> Bachelor Student</p>
+                    <p><strong>Email:</strong> <a href="mailto:developer@university.edu">developer@university.edu</a></p>
+                    <p><strong>Source Code:</strong> <a href="https://github.com/liaamirt/the-mix-bot" target="_blank" rel="noopener noreferrer">View repository on GitHub</a></p>
+                </address>
+            </div>
+        </section>
+
+    </main>
+
+    <footer role="contentinfo" aria-label="Contact information and copyright">
+        <div class="container">
+            <p style="text-align: center; padding: 2rem 0;">&copy; 2026 The Mix Bot. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

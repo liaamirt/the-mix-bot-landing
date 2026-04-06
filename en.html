@@ -72,14 +72,14 @@
         <section id="hero" class="hero-section" aria-labelledby="hero-title">
             <div class="container">
                 <img src="./assets/img/uni-logo.png" alt="University Logo" class="hero-logo" width="150" height="150">
-                <h1 id="hero-title">Development of a high-performance music bot The Mix Bot with autoplay functionality</h1>
+                <h1 id="hero-title">Development of the Telegram bot The Mix Bot for restaurant automation</h1>
                 
                 <div class="thesis-meta">
-                    <p><strong>Keywords:</strong> Telegram API, Node.js, local caching, intelligent Autoplay, Edge-ready audio, ExGram.</p>
+                    <p><strong>Keywords:</strong> Telegram API, Python, pyTelegramBotAPI, automation, table reservations, databases.</p>
                 </div>
                 
                 <p class="hero-description">
-                    This bachelor's thesis presents the development of an innovative music bot that completely eliminates the problem of streaming audio buffering thanks to a local track caching system. The bot is equipped with a genre-oriented autoplay engine and supports 21 interface languages.
+                    This bachelor's thesis presents the development of a Python-based Telegram bot that optimizes customer service for a restaurant. The bot allows users to instantly book tables, view the current menu, and leave reviews without administrator intervention.
                 </p>
             </div>
         </section>
@@ -90,11 +90,11 @@
                 <div class="card-grid">
                     <div class="card">
                         <h3>The Problem</h3>
-                        <p>Most existing solutions for media broadcasting in messengers work on the principle of direct streaming. With the slightest fluctuations in network bandwidth (ISP throttling), audio stuttering and connection drops occur.</p>
+                        <p>During peak hours, restaurant administrators do not have enough time to process phone calls and messenger texts. This leads to long waiting times, loss of potential customers, and a decrease in overall loyalty to the establishment.</p>
                     </div>
                     <div class="card">
                         <h3>Development Objective</h3>
-                        <p>To design and implement the "Edge-ready audio core" architecture, which will preload entire audio queues into the server's local storage, guaranteeing an uninterrupted user experience and resilience to packet loss.</p>
+                        <p>To design and implement a Python-based Telegram bot that will take over routine communication tasks, providing customers with instant access to restaurant services 24/7 through a user-friendly interface.</p>
                     </div>
                 </div>
             </div>
@@ -104,10 +104,10 @@
             <div class="container">
                 <h2 id="tasks-title">Main Tasks and Methodology</h2>
                 <ul class="tasks-list">
-                    <li><strong>Local Audio Cache Subsystem Development:</strong> Implementation of a mechanism for downloading media files to the server disk before initializing the voice stream.</li>
-                    <li><strong>Autoplay Engine Implementation:</strong> Creation of an algorithm that, after the queue finishes, automatically selects tracks from 20 available genres, filtering out educational videos and podcasts by analyzing duration and keywords in titles.</li>
-                    <li><strong>Dynamic Embeds Design:</strong> Creation of a two-row interactive control panel (Play, Pause, Skip, Loop) with automatic status updates in real-time.</li>
-                    <li><strong>Scaling (Sharding):</strong> Setting up sharding to support the bot's simultaneous operation on thousands of servers by distributing the load across different process instances.</li>
+                    <li><strong>Python Architecture Design:</strong> Using modern libraries (e.g., pyTelegramBotAPI) for fast and reliable processing of user requests.[1]</li>
+                    <li><strong>Table Reservation Module:</strong> Creating an interactive dialog for selecting the date, time, and number of guests with secure data recording in a relational database.</li>
+                    <li><strong>Review System Integration:</strong> Developing functionality to collect customer feedback with automatic notifications to managers about new ratings.</li>
+                    <li><strong>Interactive Menu and Contacts:</strong> Setting up Inline keyboards for convenient navigation through dish categories and quick viewing of contact information.</li>
                 </ul>
                 
                 <figure class="user-functions-diagram">
@@ -129,7 +129,7 @@
             <div class="container">
                 <h2 id="results-title">Expected Results and Contacts</h2>
                 <div class="results-content">
-                    <p>As a result of the work, a resilient software product was created. The Mix Bot demonstrates zero buffering during peak loads on Discord/Telegram servers, correctly handles connection loss (voice connection watchdog), and implements a graceful SIGINT shutdown.</p>
+                    <p>As a result of the work, a stable Telegram bot in Python was created. The Mix Bot successfully processes parallel user requests, has an intuitive interface based on Inline buttons, securely stores data, and significantly reduces the daily workload of restaurant staff.</p>
                 </div>
                 
                 <address class="contact-card">

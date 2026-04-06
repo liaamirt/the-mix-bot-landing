@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://liaamirt.github.io/the-mix-bot/sitemap.xml
